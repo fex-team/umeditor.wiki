@@ -1,1 +1,1 @@
-Welcome to the ueditormini wiki!
+Welcome to the ueditor wiki!
